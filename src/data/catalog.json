@@ -1,0 +1,182 @@
+[
+  {
+    "id": "swiftchop-12-in-1",
+    "name": "SwiftChop 12-in-1 Vegetable Chopper",
+    "category": "Kitchen Gadgets",
+    "description": "Revolutionize your meal prep with the SwiftChop 12-in-1. This versatile tool handles everything from dicing onions to spiraling zucchini in seconds, saving you time and effort in the kitchen.",
+    "price": 29.99,
+    "image": "/products/images/vegetable-chopper.png",
+    "features": [
+      "12 interchangeable stainless steel blades",
+      "Large 1.5L collection container",
+      "BPA-free, dishwasher safe materials",
+      "Non-slip base for stability"
+    ],
+    "seoKeywords": ["vegetable chopper", "meal prep tool", "kitchen gadget", "onion dicer"]
+  },
+  {
+    "id": "blendgo-portable-blender",
+    "name": "BlendGo Portable Mini Blender",
+    "category": "Kitchen Gadgets",
+    "description": "Fresh smoothies anywhere, anytime. The BlendGo is a powerful, USB-rechargeable blender that fits in your bag, perfect for health enthusiasts on the move.",
+    "price": 34.99,
+    "image": "/products/images/mini-blender.png",
+    "features": [
+      "USB-C rechargeable battery",
+      "6-leaf stainless steel blades",
+      "Self-cleaning mode",
+      "Travel-friendly compact design"
+    ],
+    "seoKeywords": ["portable blender", "mini blender", "smoothie maker", "rechargeable blender"]
+  },
+  {
+    "id": "luxegrind-electric-mill",
+    "name": "LuxeGrind Electric Salt & Pepper Mill Set",
+    "category": "Kitchen Gadgets",
+    "description": "Elevate your dining experience with the LuxeGrind. These elegant, one-handed electric mills offer adjustable coarseness and a built-in LED light for precision seasoning.",
+    "price": 44.99,
+    "image": "/products/images/grinder-set.png",
+    "features": [
+      "One-touch operation",
+      "Adjustable ceramic grind core",
+      "Built-in LED light",
+      "Modern matte black and wood design"
+    ],
+    "seoKeywords": ["electric pepper mill", "salt and pepper grinder", "kitchen accessories", "automatic grinder"]
+  },
+  {
+    "id": "puretouch-soap-dispenser",
+    "name": "PureTouch Automatic Soap Dispenser",
+    "category": "Home Improvement",
+    "description": "Upgrade your hygiene with the PureTouch. This sleek, touchless dispenser reduces germ spread and looks beautiful on any countertop with its fingerprint-resistant finish.",
+    "price": 24.99,
+    "image": "/products/images/soap-dispenser.png",
+    "features": [
+      "Infrared motion sensor technology",
+      "Waterproof IPX4 rating",
+      "Adjustable soap volume",
+      "High-quality stainless steel finish"
+    ],
+    "seoKeywords": ["automatic soap dispenser", "touchless soap", "bathroom gadget", "hygienic home"]
+  },
+  {
+    "id": "cozycup-mug-warmer",
+    "name": "CozyCup Smart Mug Warmer",
+    "category": "Smart Home",
+    "description": "Never let your coffee get cold again. The CozyCup features precise temperature control and an auto-shutoff safety timer, making it the perfect companion for your home office.",
+    "price": 19.99,
+    "image": "/products/images/mug-warmer.png",
+    "features": [
+      "Adjustable temperature settings",
+      "Gravity induction auto-on/off",
+      "Waterproof heating plate",
+      "Ultra-thin wood grain design"
+    ],
+    "seoKeywords": ["mug warmer", "coffee heater", "smart home office", "desk accessory"]
+  },
+  {
+    "id": "frothmaster-milk-frother",
+    "name": "FrothMaster Handheld Milk Frother",
+    "category": "Kitchen Gadgets",
+    "description": "Create cafe-quality foam at home in seconds. The FrothMaster is a powerful, lightweight whisk that makes perfect lattes, cappuccinos, and hot chocolates.",
+    "price": 14.99,
+    "image": "/products/images/milk-frother.png",
+    "features": [
+      "High-speed 19,000 RPM motor",
+      "Double spring whisk for extra foam",
+      "Easy to clean stainless steel",
+      "Ergonomic soft-touch handle"
+    ],
+    "seoKeywords": ["milk frother", "coffee whisk", "latte maker", "handheld frother"]
+  },
+  {
+    "id": "ecofresh-silicone-bags",
+    "name": "EcoFresh Reusable Silicone Bag Set",
+    "category": "Kitchen Gadgets",
+    "description": "Reduce plastic waste with EcoFresh. These durable, leak-proof silicone bags are perfect for storing snacks, sous-vide cooking, or organizing your fridge.",
+    "price": 22.99,
+    "image": "/products/images/silicone-bags.png",
+    "features": [
+      "Set of 6 multi-size bags",
+      "Airtight and leak-proof seal",
+      "Microwave, freezer, and dishwasher safe",
+      "100% Food-grade silicone"
+    ],
+    "seoKeywords": ["reusable storage bags", "silicone bags", "eco-friendly kitchen", "food storage"]
+  },
+  {
+    "id": "maghold-knife-strip",
+    "name": "MagHold Walnut Magnetic Knife Strip",
+    "category": "Kitchen Gadgets",
+    "description": "Display your knives safely and stylishly. The MagHold combines the natural beauty of walnut wood with powerful magnets to keep your tools within reach while saving counter space.",
+    "price": 39.99,
+    "image": "/products/images/knife-strip.png",
+    "features": [
+      "Premium sustainably sourced walnut",
+      "Extra-strong neodymium magnets",
+      "Easy wall-mount installation",
+      "Protects knife edges from dulling"
+    ],
+    "seoKeywords": ["magnetic knife holder", "knife strip", "kitchen organization", "walnut wood holder"]
+  },
+  {
+    "id": "sealsnap-bag-sealer",
+    "name": "SealSnap Mini Handheld Bag Sealer",
+    "category": "Kitchen Gadgets",
+    "description": "Keep snacks fresh and crunchy. The SealSnap creates an airtight seal on any plastic bag in seconds, preventing food waste and saving money.",
+    "price": 12.99,
+    "image": "/products/images/bag-sealer.png",
+    "features": [
+      "Dual function: heat sealer and cutter",
+      "Compact and portable design",
+      "Magnetic base for fridge storage",
+      "Heats up in under 3 seconds"
+    ],
+    "seoKeywords": ["bag sealer", "mini heat sealer", "food preservation", "kitchen hack"]
+  },
+  {
+    "id": "spacesaver-sink-rack",
+    "name": "SpaceSaver Over-the-Sink Drying Rack",
+    "category": "Kitchen Gadgets",
+    "description": "Maximize your kitchen space with the SpaceSaver. This sturdy, expandable rack fits over most sinks, allowing dishes to drip-dry directly into the basin.",
+    "price": 49.99,
+    "image": "/products/images/drying-rack.png",
+    "features": [
+      "Expandable width (25\" to 33\")",
+      "Rust-resistant stainless steel",
+      "Includes sponge and utensil holders",
+      "Stable non-slip suction feet"
+    ],
+    "seoKeywords": ["dish drying rack", "over sink rack", "small kitchen storage", "kitchen organizer"]
+  },
+  {
+    "id": "vinovolt-wine-opener",
+    "name": "VinoVolt Electric Wine Opener Set",
+    "category": "Smart Home",
+    "description": "Open any bottle of wine effortlessly. The VinoVolt set includes everything you need for the perfect pour, from foil cutting to aerating.",
+    "price": 39.99,
+    "image": "/products/images/wine-opener.png",
+    "features": [
+      "Opens up to 60 bottles on one charge",
+      "Transparent window for visibility",
+      "Includes foil cutter and aerator",
+      "Sleek metallic blue finish"
+    ],
+    "seoKeywords": ["electric wine opener", "wine accessories", "automatic corkscrew", "wine gift set"]
+  },
+  {
+    "id": "glowpath-motion-lights",
+    "name": "GlowPath Motion Sensor LED Lights",
+    "category": "Home Improvement",
+    "description": "Illuminate your home automatically. These slim, rechargeable LED strips are perfect for closets, under-cabinets, or hallways, providing light exactly when you need it.",
+    "price": 27.99,
+    "image": "/products/images/closet-lights.png",
+    "features": [
+      "Passive infrared motion detection",
+      "Magnetic strip for easy mounting",
+      "USB rechargeable battery",
+      "Dual mode: Auto or Always-on"
+    ],
+    "seoKeywords": ["motion sensor lights", "under cabinet lighting", "LED closet lights", "rechargeable lights"]
+  }
+]
